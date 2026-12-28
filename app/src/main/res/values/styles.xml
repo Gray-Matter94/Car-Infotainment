@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Horizon" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#ff050b18</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:colorAccent">#ff81d4ff</item>
+        <item name="android:navigationBarColor">#ff050b18</item>
+    </style>
+</resources>

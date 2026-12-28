@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="drive_away">Pulling away</string>
+    <string name="drive_cruise">Cruising</string>
+    <string name="drive_end">Tap the scene to end</string>
+    <string name="drive_parked">Parked</string>
+    <string name="drive_slow">Slowing down</string>
+    <string name="drive_stopped">Stopped</string>
+    <string name="drive_test">CAR ANIMATION TEST</string>
+    <string name="empty_apps">No launchable apps found</string>
+    <string name="trip_avg">Avg  %1$d km/h</string>
+    <string name="trip_peak">Peak  %1$d km/h</string>
+    <string name="trip_time">Moving  %1$s</string>
+    <string name="welcome_model">i10 Sportz</string>
+    <string name="welcome_skip">Skip</string>
+</resources>

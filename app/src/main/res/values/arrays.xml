@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="sky_samples">
+        <item>Morning</item>
+        <item>Afternoon</item>
+        <item>Evening</item>
+        <item>Night</item>
+    </string-array>
+    <string-array name="welcome_subtitles">
+        <item>ladies and gentlemen.</item>
+        <item>with Hyundai.</item>
+        <item>captain speaking.</item>
+        <item>seatbelt fastened.</item>
+        <item></item>
+        <item></item>
+    </string-array>
+    <string-array name="welcome_titles">
+        <item>Greetings,</item>
+        <item>Welcome aboard</item>
+        <item>This is your</item>
+        <item>Please keep your</item>
+        <item>Enjoy the ride.</item>
+        <item>Thank you.</item>
+    </string-array>
+</resources>

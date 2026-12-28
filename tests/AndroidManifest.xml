@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="dev.horizon.i10.sportz.test">
+    <application android:label="Horizon scene tests" android:allowBackup="false"/>
+    <instrumentation android:name="dev.horizon.i10.SceneryTest"
+        android:targetPackage="dev.horizon.i10.sportz" />
+</manifest>
